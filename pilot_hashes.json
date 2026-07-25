@@ -1,0 +1,68 @@
+{
+  "generated_at_utc": "2026-07-25T00:23:47.044628+00:00",
+  "source_dir": "public_benchmark_results/mmlu_pro_no_loop_pilot",
+  "frozen_dir": "public_benchmark_results/mmlu_pro_no_loop_pilot_frozen",
+  "hashes": {
+    "locked_500_question_sample": {
+      "path": "public_benchmark_results/mmlu_pro_no_loop_pilot_frozen/pilot_500_lock.json",
+      "sha256": "24f6124de06bbe2becd2b8152c710b3ab0eb2788475c674c71190bca7804a771"
+    },
+    "omnion_frozen_implementation_files": [
+      {
+        "path": "omnion_independent_loop/runtime.py",
+        "expected_sha256": "dc62e296e7ec70ea786ab57e7aeec36af0069049bc7540fb58a62ef3e966be4a",
+        "actual_sha256": "dc62e296e7ec70ea786ab57e7aeec36af0069049bc7540fb58a62ef3e966be4a",
+        "match": true
+      },
+      {
+        "path": "omnion_independent_loop/dev_eval.py",
+        "expected_sha256": "90e06b101f1728540022ae92a8c769eb65848911f23d1ffe82c0bd9baefd9820",
+        "actual_sha256": "90e06b101f1728540022ae92a8c769eb65848911f23d1ffe82c0bd9baefd9820",
+        "match": true
+      },
+      {
+        "path": "run_omnion_independent_loop.py",
+        "expected_sha256": "a4744958a47c1b0877c6d4232d699b826460baab3ffd57501521d18e14f60d79",
+        "actual_sha256": "a4744958a47c1b0877c6d4232d699b826460baab3ffd57501521d18e14f60d79",
+        "match": true
+      }
+    ],
+    "benchmark_runner_files": [
+      {
+        "path": "run_mmlu_pro_no_loop_pilot.py",
+        "sha256": "f68dbc38ef1faf166b542427ef7c595bde0eacd2a2d7ba4b1f0bf45a9fb2a5fd"
+      },
+      {
+        "path": "public_benchmarks/mmlu_pro_no_loop/pilot_runner.py",
+        "sha256": "8049ee237a3dfda60d25b22f37926689ca353452d650ae5bf040be64b3475274"
+      }
+    ],
+    "configuration": {
+      "provider_healthcheck_path": "public_benchmark_results/mmlu_pro_no_loop_pilot_frozen/pilot_provider_healthcheck.json",
+      "provider_healthcheck_sha256": "94c70df621cb939a762aae707b181784bf4325a568ba4a4ad4c808c7c0d7d5e9",
+      "model_settings_hash_from_integrity": "ab45556084c988a5a7a559bfb41fa90e0786f455e7ea7fa946e935484aea4957"
+    },
+    "raw_result_records": [
+      {
+        "path": "public_benchmark_results/mmlu_pro_no_loop_pilot_frozen/pilot_base_rows.jsonl",
+        "sha256": "8b77c611a032e9ecdf57f8acee5c9f88eb3942e25cc99cf5f670adb4f31bb5e9"
+      },
+      {
+        "path": "public_benchmark_results/mmlu_pro_no_loop_pilot_frozen/pilot_omnion_rows.jsonl",
+        "sha256": "7629e4a45fb44b9aad36699f4d1c22ffa6ba32477e3dd9ec1b19501ce84108ce"
+      }
+    ],
+    "summary": {
+      "path": "public_benchmark_results/mmlu_pro_no_loop_pilot_frozen/pilot_summary.md",
+      "sha256": "ea4241d638acaebdaeb19eadb5a1e8bd0ef08b3ecdf78235ab69c60e10e6b247"
+    },
+    "integrity_report": {
+      "path": "public_benchmark_results/mmlu_pro_no_loop_pilot_frozen/pilot_integrity.json",
+      "sha256": "8ec9618ebc6ad78cf1c731834146b8f0f7b982b252588d21c5c93bbff3fd3251"
+    },
+    "pilot_report": {
+      "path": "public_benchmark_results/mmlu_pro_no_loop_pilot_frozen/pilot_report.json",
+      "sha256": "0e5c4fbb5dec8c0833754242b0ae75296345611b09456333416f0476baceeca2"
+    }
+  }
+}

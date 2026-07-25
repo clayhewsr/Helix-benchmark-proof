@@ -1,0 +1,30 @@
+{
+  "answer_key_isolated_until_scoring": true,
+  "exactly_500_base_evals": true,
+  "exactly_500_omnion_evals": true,
+  "final_verifier_disabled": true,
+  "freeze_preserved_after": true,
+  "freeze_preserved_before": true,
+  "freeze_status": true,
+  "identical_model_settings": true,
+  "identical_question_order_for_arms": true,
+  "integrity_status": "PASS",
+  "invalid_outputs": {
+    "base": 0,
+    "omnion": 0,
+    "total": 0
+  },
+  "lock_file_present": true,
+  "loop_disabled": true,
+  "model_settings_hash": "ab45556084c988a5a7a559bfb41fa90e0786f455e7ea7fa946e935484aea4957",
+  "no_cot_content_sent": true,
+  "omnion_cannot_see_base_answer": true,
+  "provider_failures": {
+    "base": 0,
+    "omnion": 0,
+    "total": 0
+  },
+  "provider_health_check_passed": true,
+  "question_order_locked": true,
+  "question_set_hash": "6263bc13d8fb5d251c8a6cd0a90e285f1350e435d339356c37df20505b3a082d"
+}

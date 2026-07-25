@@ -1,0 +1,56 @@
+{
+  "generated_at_utc": "2026-07-25T00:23:47.044628+00:00",
+  "freeze_name": "mmlu_pro_no_loop_pilot_frozen",
+  "source_artifacts_preserved_without_overwrite": true,
+  "source_hashes_unchanged_during_freeze": true,
+  "verification": {
+    "metrics": {
+      "base_correct": 277,
+      "base_total": 500,
+      "base_accuracy": 0.554,
+      "omnion_correct": 287,
+      "omnion_total": 500,
+      "omnion_accuracy": 0.574,
+      "raw_delta": 0.019999999999999907,
+      "wins": 19,
+      "losses": 9,
+      "ties": 472,
+      "ci95_lo": 0.0,
+      "ci95_hi": 0.042,
+      "p_value": 0.08897301170181332,
+      "significant_p_lt_0_05": false,
+      "classification": "PILOT INCONCLUSIVE"
+    },
+    "integrity_checks": {
+      "sample_size_unchanged_500": true,
+      "base_277_of_500": true,
+      "omnion_287_of_500": true,
+      "raw_delta_0_0200": true,
+      "wins_losses_ties_19_9_472": true,
+      "provider_failures_zero": true,
+      "invalid_outputs_zero": true,
+      "answer_key_isolation_pass": true,
+      "omnion_freeze_pass": true,
+      "no_loop_pass": true,
+      "final_verifier_disabled_pass": true,
+      "identical_base_model_pass": true,
+      "identical_model_settings_pass": true,
+      "identical_question_order_pass": true,
+      "no_benchmark_rerun_occurred_during_this_task": true
+    },
+    "overall_integrity_pass": true
+  },
+  "full_benchmark_plan_without_execution": {
+    "full_mmlu_pro_question_count": 12032,
+    "full_base_evaluations": 12032,
+    "full_omnion_evaluations": 12032,
+    "total_estimated_api_calls": 24064,
+    "estimated_input_tokens": 6708033,
+    "estimated_output_tokens": 2007660,
+    "estimated_full_run_cost_usd": null,
+    "estimated_full_run_time_seconds": 36289.177225216,
+    "estimated_full_run_time_hours": 10.080327007004446,
+    "ready_for_full_run": true,
+    "execution_performed": false
+  }
+}
